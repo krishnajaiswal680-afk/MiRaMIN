@@ -1,0 +1,12 @@
+asyncio
+streamlit
+httpx
+python-dotenv
+pydantic
+motor
+openai
+groq
+fastapi
+uvicorn
+requests
+pymongo
